@@ -5,7 +5,7 @@ Welcome to the flutter wiki!
 [flutter教程](https://book.flutterchina.club)
 
 ### vscode 插件
-Flutter
-Dart
-Flutter Widget Snippets
-Awesome Flutter Snippets
+* Flutter
+* Dart
+* Flutter Widget Snippets
+* Awesome Flutter Snippets
