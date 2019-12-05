@@ -7,5 +7,7 @@ Welcome to the flutter wiki!
 ### vscode 插件
 * Flutter
 * Dart
-* Flutter Widget Snippets
-* Awesome Flutter Snippets
+* Flutter Widget Snippets  代码模板
+* Awesome Flutter Snippets  代码模板
+* Material Icon Theme  文件图标
+* Bracket Pair Colorizer 2  括号插件
