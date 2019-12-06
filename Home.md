@@ -38,6 +38,31 @@ Welcome to the flutter wiki!
 | `fimpmat`   | Add material's package import statement                      |
 | `fstream`   | Display a StreamBuilder widget                               |
 
+### Dart related snippets
+
+| Snippet    | Description                                        |
+| ---------- | -------------------------------------------------- |
+| `dvar`     | Dart variable declaration using `var`              |
+| `dfinal`   | Dart variable declaration using `final`            |
+| `dconst`   | Dart variable declaration using `const`            |
+| `dinvar`   | Dart Public Instance variable snippet              |
+| `dprinvar` | Dart Private instance variable snippet             |
+| `dmt`      | Dart public method snippet                         |
+| `dprmt`    | Dart private method snippet                        |
+| `darr`     | Dart public arrow function snippet                 |
+| `dprarr`   | Dart private arrow function snippet                |
+| `dopnctor` | Dart optional named parameters constructor snippet |
+| `dlist`    | Dart `List` collection snippet                     |
+| `dmap`     | Dart `Map` collection snippet                      |
+| `dset`     | Dart `Set` collection snippet                      |
+| `dgetarr`  | Dart arrow function getter snippet                 |
+| `dimpas`   | Dart `import as` snippet                           |
+| `dimpshow` | Dart `import show` snippet                         |
+| `dimplazy` | Dart `import deffered as` snippet                  |
+| `dimphide` | Dart `import hide` snippet                         |
+| `dexhide`  | Dart `export hide` snippet                         |
+| `dexshow`  | Dart `export show` snippet                         |
+| `dconvert` | Dart `convert` lib import snippet                  |
 
 
 代码：
